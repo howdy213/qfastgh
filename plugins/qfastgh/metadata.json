@@ -1,0 +1,8 @@
+{
+    "Uuid": "e6885f44-09cc-4639-b386-a979c95b9772",
+    "Name": "qfastgh",
+    "Version": "1.0.0",
+    "Author": "howdy213",
+    "Homepage": "https://github.com/howdy213/fastgh",
+    "Desc": "GitHub repository explorer with configurable mirrors, lazy loading and download manager"
+}

@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/qfastgh">
+        <file>icons/app.svg</file>
+        <file>icons/home.svg</file>
+        <file>icons/repo.svg</file>
+        <file>icons/mirror.svg</file>
+        <file>icons/download.svg</file>
+        <file>icons/settings.svg</file>
+    </qresource>
+</RCC>

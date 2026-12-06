@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>icon/we.png</file>
+        <file>icon/we.ico</file>
+    </qresource>
+    <qresource prefix="/fonts">
+        <file alias="HarmonyOS_Sans_SC_Light.ttf">fonts/HarmonyOS_Sans_SC_Light.ttf</file>
+    </qresource>
+</RCC>
