@@ -48,7 +48,7 @@ qfastgh 是 [fastgh](https://github.com/howdy213/fastgh) 的 Qt 6 / C++ 桌面�
 
 第三方许可证：
 
-- WidgetExplorer: [Apache License 2.0](licenses/LICENSE-WidgetExplorer)
-- Qt: [LGPLv3 许可证](licenses/LICENSE.LESSER-Qt)
-- WECore: [Apache License 2.0](licenses/LICENSE-WECore)
+- WidgetExplorer: [Apache License 2.0](licenses/Apache-2.0.txt)
+- Qt: [LGPLv3 许可证](licenses/LGPL-3.0.txt)
+- WECore: [Apache License 2.0](licenses/Apache-2.0.txt)
 - 字体采用 HarmonyOS_Sans_SC_Light: [HarmonyOS-Sans-LICENSE](src/fonts/HarmonyOS-Sans-LICENSE.txt)
