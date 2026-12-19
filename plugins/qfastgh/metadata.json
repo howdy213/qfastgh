@@ -4,5 +4,5 @@
     "Version": "1.0.0",
     "Author": "howdy213",
     "Homepage": "https://github.com/howdy213/fastgh",
-    "Desc": "GitHub repository explorer with configurable mirrors, lazy loading and download manager"
+    "Desc": "GitHub 仓库浏览与镜像加速，支持自定义镜像、懒加载与下载管理"
 }

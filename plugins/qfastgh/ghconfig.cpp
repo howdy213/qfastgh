@@ -401,29 +401,6 @@ void GhConfig::loadMirrors() {
         m_schemes.append(s);
     }
 
-    // 兼容旧的 mirrors.json：迁移其中自定义（非内置）方案。
-    if (files.isEmpty()) {
-        QFile legacy(QDir(m_configDir).filePath(QStringLiteral("mirrors.json")));
-        if (legacy.open(QIODevice::ReadOnly)) {
-            const QJsonArray arr = QJsonDocument::fromJson(legacy.readAll())
-                                       .object()
-                                       .value(QStringLiteral("schemes"))
-                                       .toArray();
-            for (const QJsonValue &v : arr) {
-                const QJsonObject o = v.toObject();
-                if (o.value(QStringLiteral("builtin")).toBool(false))
-                    continue;
-                MirrorScheme s;
-                s.id = schemeId();
-                s.name = o.value(QStringLiteral("name")).toString(tr("导入方案"));
-                for (const QJsonValue &mv :
-                     o.value(QStringLiteral("mirrors")).toArray())
-                    s.mirrors.append(mirrorFromJson(mv.toObject()));
-                m_schemes.append(s);
-            }
-        }
-    }
-
     // 内置方案始终存在且只有一个，由代码生成并放在最前。
     m_schemes.prepend(builtinScheme());
 
